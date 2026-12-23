@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首頁 | 電機工程入門</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>電機工程入門</h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a class="active" href="index.html">首頁</a></li>
+                <li><a href="components.html">電子元件</a></li>
+                <li><a href="experiment.html">互動實驗</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="wp">
+        <div class="banner">
+            <div class="banner-text">
+                <h2>認識電機工程</h2>
+                <p>從基本電子元件到電路控制，了解生活中無所不在的電機技術。</p>
+                <button id="intro-button" type="button" aria-expanded="false" aria-controls="intro">顯示介紹</button>
+                <p id="intro" class="hide">電機工程包含電子電路、電力系統、自動控制及微控制器。手機、電腦、電動車和智慧家電都需要這些技術。</p>
+            </div>
+            <div class="circuit-demo" aria-label="電路符號示意">
+                <div class="circuit-board">
+                    <div class="chip floating">IC</div>
+                    <div class="pin-row">● ● ● ● ●</div>
+                </div>
+                <p>微控制器與電路</p>
+            </div>
+        </div>
+
+        <h2>電機工程的應用</h2>
+        <div class="sp">
+            <div class="cad">
+                <h3>電力系統</h3>
+                <p>將電能從發電端傳送到家庭、學校及工廠。</p>
+            </div>
+            <div class="cad">
+                <h3>電子電路</h3>
+                <p>使用電子元件處理訊號、控制電流及電壓。</p>
+            </div>
+            <div class="cad">
+                <h3>自動控制</h3>
+                <p>透過感測器與控制器，使機器自動運作。</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>電機工程入門 | 網頁程式設計期末作品</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

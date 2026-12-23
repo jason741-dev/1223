@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互動實驗 | 電機工程入門</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>電機工程入門</h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="components.html">電子元件</a></li>
+                <li><a class="active" href="experiment.html">互動實驗</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="wp">
+        <h2>電路互動實驗</h2>
+        <p>利用 JavaScript 模擬電路開關，並計算基本電流。</p>
+        <div class="sp">
+            <div class="cad">
+                <h3>LED 亮滅控制</h3>
+                <div class="led-area">
+                    <div id="led"></div>
+                    <p id="led-status" aria-live="polite">LED 目前熄滅</p>
+                </div>
+                <button id="led-on" type="button">開燈</button>
+                <button id="led-off" type="button">關燈</button>
+            </div>
+            <div class="cad">
+                <h3>歐姆定律計算</h3>
+                <p>公式：I = V / R</p>
+                <p><label for="voltage">電壓 (V)</label><br>
+                <input id="voltage" type="number" step="any" value="5"></p>
+                <p><label for="resistance">電阻 (Ω)</label><br>
+                <input id="resistance" type="number" step="any" min="0.000001" value="1000"></p>
+                <button id="calculate" type="button">計算電流</button>
+                <p id="result" aria-live="polite">請按下計算按鈕。</p>
+            </div>
+        </div>
+        <p>以上為網頁上的理想電路示範，不會控制實體設備。</p>
+    </main>
+
+    <footer>
+        <p>電機工程入門 | 網頁程式設計期末作品</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

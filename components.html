@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>電子元件 | 電機工程入門</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>電機工程入門</h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="index.html">首頁</a></li>
+                <li><a class="active" href="components.html">電子元件</a></li>
+                <li><a href="experiment.html">互動實驗</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="wp">
+        <h2>常見電子元件</h2>
+        <p>認識三種基礎電路元件，點擊按鈕查看詳細用途。</p>
+        <div class="sp">
+            <div class="cad">
+                <div class="component-picture"><div class="resistor"></div></div>
+                <h3>電阻 Resistor</h3>
+                <p>限制電路中的電流。</p>
+                <button class="detail-button" type="button" aria-expanded="false" aria-controls="resistor-info">顯示介紹</button>
+                <p id="resistor-info" class="hide">電阻的單位是歐姆（Ω），例如 LED 串聯電阻可以限制電流。</p>
+            </div>
+            <div class="cad">
+                <div class="component-picture"><div class="capacitor"></div></div>
+                <h3>電容 Capacitor</h3>
+                <p>儲存電荷及電能。</p>
+                <button class="detail-button" type="button" aria-expanded="false" aria-controls="capacitor-info">顯示介紹</button>
+                <p id="capacitor-info" class="hide">電容的單位是法拉（F），常見用途有濾波與穩定電源電壓。</p>
+            </div>
+            <div class="cad">
+                <div class="component-picture"><div class="led-symbol"></div></div>
+                <h3>發光二極體 LED</h3>
+                <p>適當的正向電流通過時會發光。</p>
+                <button class="detail-button" type="button" aria-expanded="false" aria-controls="led-info">顯示介紹</button>
+                <p id="led-info" class="hide">LED 有方向性，接反時通常不會發光，常用於顯示與照明。</p>
+            </div>
+        </div>
+        <h2>元件比較</h2>
+        <table>
+            <tr><th>元件</th><th>功能</th><th>常見應用</th></tr>
+            <tr><td>電阻</td><td>限制電流</td><td>LED 限流</td></tr>
+            <tr><td>電容</td><td>儲存電荷</td><td>電源濾波</td></tr>
+            <tr><td>LED</td><td>發光</td><td>指示燈</td></tr>
+        </table>
+    </main>
+
+    <footer>
+        <p>電機工程入門 | 網頁程式設計期末作品</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
